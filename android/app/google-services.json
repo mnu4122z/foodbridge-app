@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "180393661204",
-    "project_id": "food-bridge-223071093",
-    "storage_bucket": "food-bridge-223071093.firebasestorage.app"
+    "project_number": "868882095941",
+    "project_id": "nejat-ghazaa",
+    "storage_bucket": "nejat-ghazaa.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:180393661204:android:256a6bb2d949bfa69fa801",
+        "mobilesdk_app_id": "1:868882095941:android:f44813cd7b0c86cb5e282c",
         "android_client_info": {
           "package_name": "com.example.food_bridge"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDhEFD5FF6GDJGHc1hq7kEiC5F0IfU9s8g"
+          "current_key": "AIzaSyCKZSjlTp6bjrBPyMsci-PuXNW8WNeoWOM"
         }
       ],
       "services": {
